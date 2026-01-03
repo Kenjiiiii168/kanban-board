@@ -1,0 +1,62 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+#kanbanBoard {
+    display: flex;
+    column-gap: 24px;
+    padding: 48px;
+    height: 100%;
+    width: 100%;
+}
+
+.swimlane {
+    border: 1px solid black;
+    flex-basis: 1;
+    flex-shrink: 0;
+    flex-grow: 1;
+}
+
+.header {
+    text-align: center;
+    font-weight: bold;
+    padding: 8px;
+}
+
+.card {
+    padding: 16px;
+    border-radius: 4px;
+
+    .toDo & {
+        background-color: yellow;
+        color: black;
+    }
+
+    .doing & {
+        background-color: green;
+        color: white;
+    }
+
+    .done & {
+        background-color: black;
+        color: white;
+    }
+
+    .hold & {
+        background-color: red;
+        color: white;
+    }
+}
+
+
+#dragged {
+    background-color: crimson;
+}
